@@ -1,28 +1,307 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Group 9 Website</title>
+
+<style>
+
+/* GENERAL */
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8eaf2;
+    color: #51345f;
+    line-height: 1.6;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+    background-color: white;
+    padding: 25px;
+    border: 2px solid #a56bb5;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #8a2be2;
+}
+
+header h1 span {
+    color: #db7093;
+}
+
+header p {
+    color: #80658a;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* SECTION */
+section {
+    margin: 25px 0;
+    padding: 25px;
+    border: 1px solid #dda0dd;
+    text-align: center;
+}
+
+/* ABOUT */
+.about h2,
+.destination h2 {
+    color: #8a2be2;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 14px;
+    color: #705b75;
+}
+
+/* DESTINATION */
+.destination p {
+    font-size: 14px;
+    color: #80658a;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: block;
+    width: 190px;
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.it111 {
+    background-color: #8a2be2;
+}
+
+.it112 {
+    background-color: #db7093;
+}
+
+.button:hover {
+    opacity: 0.8;
+    transform: translateY(-3px);
+}
+
+/* MEMBERS - NO BORDER */
+.members {
+    text-align: center;
+    padding: 25px 10px;
+    margin: 30px 0;
+    border: none;
+}
+
+.members h2 {
+    color: #8a2be2;
+    margin-bottom: 10px;
+}
+
+.members p {
+    color: #80658a;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.member-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 450px;
+    margin: auto;
+}
+
+.member {
+    background-color: #f8eaf2;
+    padding: 12px;
+    border-radius: 6px;
+    color: #704283;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    border-top: 1px solid #dda0dd;
+}
+
+footer h2 {
+    color: #db7093;
+    font-size: 22px;
+}
+
+footer p {
+    color: #80658a;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 20px 12px;
+    }
+
+    .button-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .button {
+        width: 85%;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
-    
 
-    <h1>STUDENT PROFILE</h1>
+<div class="container">
 
-    <ul>
-      <li>Complete Name: Heart C. Pedregosa</li>  
-      <li>Student ID: 2026306687</li> 
-      <li>Seection: BSIT-1A</li> 
-    </ul>
+    <!-- HEADER -->
+    <header>
 
-    <h2>Profile Picture</h2>
+        <h1>
+            WELCOME <span>TRAVELER!</span>
+        </h1>
+
+        <p>
+            Every subject brings a new lesson.
+            Choose where your learning journey begins.
+        </p>
+
+    </header>
 
 
-    <center>
-    <img src="https://scontent.fceb6-2.fna.fbcdn.net/v/t39.30808-1/936038112_1550293510488798_6787164457627829068_n.jpg?stp=c0.0.1158.1158a_dst-jpg_tt6&cstp=mx1158x1158&ctp=s160x160&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeH8JVcxJuVf9VsnSHA-rKP0jN_mFAUCcFyM3-YUBQJwXFI-mHhK1LhYx_K4yFJ9735Ars6OjtSeR1GH0YjupMLm&_nc_ohc=6MSQS9Tm24YQ7kNvwHZmKMU&_nc_oc=AdoJURLFHrJ-ICBBMLDmm8ql5443n50b11IbLypfFGURXc1uKq_gWdvi6h78s8D_JH8&_nc_zt=24&_nc_ht=scontent.fceb6-2.fna&_nc_gid=xH95WX4WzuNv2gHKJRLGAQ&_nc_ss=7b3a8&oh=00_AQX0tviA6I1u1CdctlDQJRHiOeIDQjiBomNPl25-zbHjvg&oe=6B297B48" width="300" alt="Heart Pedregosa">
-    </center>
+    <!-- ABOUT -->
+    <section class="about">
 
-   
+        <h2>ABOUT</h2>
+
+        <p>
+            Welcome to Group 9's website! This page contains
+            our learning activities, projects, and outputs
+            from Introduction to Computing and Computer
+            Programming. Explore our work and discover
+            what we have learned together.
+        </p>
+
+    </section>
+
+
+    <!-- DESTINATION -->
+    <section class="destination">
+
+        <h2>CHOOSE YOUR DESTINATION</h2>
+
+        <p>
+            Select a subject to explore our activities and projects.
+        </p>
+
+        <div class="button-container">
+
+            <a href="file:///C:/Users/Maricel/Desktop/IT111%20WEBPAGE%20GROUP%209/index.html#ws7" class="button it111">
+                IT-111
+            </a>
+
+            <a href="file:///C:/Users/Maricel/Desktop/IT112%20WEBPAGE%20GROUP%209/index.html" class="button it112">
+                IT-112
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- GROUP MEMBERS -->
+    <div class="members">
+
+        <h2>GROUP 9 MEMBERS</h2>
+
+        <p>
+            Four members, one team, and a shared learning journey.
+        </p>
+
+        <div class="member-list">
+
+            <div class="member">
+                Heart C. Pedregosa
+            </div>
+
+            <div class="member">
+                Rayson G. Salazar
+            </div>
+
+            <div class="member">
+                Fatima Villegas
+            </div>
+
+            <div class="member">
+                Maricel G. Talisic
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>THANK YOU FOR VISITING!</h2>
+
+        <p>GROUP 9 | INTRODUCTION TO COMPUTING</p>
+
+        <p>Learning Together, Growing Together.</p>
+
+        <p>© 2026 Group 9</p>
+
+    </footer>
+
+</div>
+
 </body>
 </html>
