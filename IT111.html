@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCycle - Waste Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            color: #4b3155;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-bottom: 3px solid #db7093;
+        }
+
+        header h1 {
+            color: #8e44ad;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #a64d79;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #8e44ad;
+            background-color: #fce4ec;
+            border: 1px solid #db7093;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #db7093;
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+
+        .card {
+            background-color: white;
+            border: 1px solid #e6a6c1;
+            border-radius: 8px;
+            padding: 18px;
+            margin-bottom: 22px;
+        }
+
+        .card h2 {
+            color: #8e44ad;
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #c05a87;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th, td {
+            border: 1px solid #d8a0b8;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #eadcf8;
+            color: #703b87;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fff5f8;
+        }
+
+        .note {
+            font-size: 13px !important;
+            color: #a64d79;
+            margin-top: 10px;
+        }
+
+        .references li {
+            margin: 0 0 18px 22px;
+            padding-left: 3px;
+        }
+
+        a {
+            color: #b04478;
+        }
+
+        .references a {
+            display: inline-block;
+            margin-top: 4px;
+            font-weight: bold;
+        }
+
+        .references a:hover {
+            color: #8e44ad;
+        }
+
+        footer {
+            background-color: #eadcf8;
+            color: #703b87;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #db7093;
+            font-size: 14px;
+        }
+
+        @media screen and (max-width: 600px) {
+            header h1 {
+                font-size: 21px;
+            }
+
+            nav a {
+                font-size: 13px;
+                padding: 7px 10px;
+            }
+
+            .card {
+                padding: 14px;
+            }
+
+            .card h2 {
+                font-size: 19px;
+            }
+
+            th, td {
+                font-size: 12px;
+                padding: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>EcoCycle: Waste Collection and Recycling Management System</h1>
+        <p>IT111 - Introduction to Computing | Module 8</p>
+
+        <nav>
+            <a href="#ws1">Worksheet 1</a>
+            <a href="#ws2">Worksheet 2</a>
+            <a href="#ws3">Worksheet 3</a>
+            <a href="#ws4">Worksheet 4</a>
+            <a href="#ws5">Worksheet 5</a>
+            <a href="#ws6">Worksheet 6</a>
+            <a href="#ws7">Worksheet 7</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="card">
+            <h2>Our Project</h2>
+
+            <p><strong>Topic:</strong> Improving Waste Collection and Recycling Practices in Schools</p>
+
+            <p>
+                EcoCycle is a proposed web-based system that helps schools
+                manage waste collection and recycling. It allows students
+                to report recyclable waste, check collection information,
+                and learn proper waste segregation.
+            </p>
+
+            <p>
+                This project supports Sustainable Development Goal 12,
+                especially Target 12.5, which aims to reduce waste through
+                prevention, reduction, recycling, and reuse.
+            </p>
+        </section>
+
+        <section class="card" id="ws1">
+            <h2>Student Worksheet 1: SDG and Sense Problem Identification</h2>
+
+            <table>
+                <tr>
+                    <th>Guide</th>
+                    <th>Group Response</th>
+                </tr>
+                <tr>
+                    <td>Selected SDG</td>
+                    <td>SDG 12 - Responsible Consumption and Production.</td>
+                </tr>
+                <tr>
+                    <td>Specific Target</td>
+                    <td>Target 12.5 - Reduce waste through prevention, reduction, recycling, and reuse.</td>
+                </tr>
+                <tr>
+                    <td>Setting / Location</td>
+                    <td>School classrooms, hallways, canteen, and other common areas.</td>
+                </tr>
+                <tr>
+                    <td>Observed Issue</td>
+                    <td>Some students may throw recyclable materials together with other waste because proper segregation is not always followed.</td>
+                </tr>
+                <tr>
+                    <td>Evidence that the Issue Exists</td>
+                    <td>Waste bins may contain mixed materials such as plastic bottles, paper, and food waste. These examples should be confirmed through actual school observation.</td>
+                </tr>
+                <tr>
+                    <td>Who Is Affected?</td>
+                    <td>Students, teachers, school cleaners, and other school staff.</td>
+                </tr>
+                <tr>
+                    <td>Why Is It Important?</td>
+                    <td>Proper waste management helps keep the school clean and encourages students to recycle and reuse materials.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card" id="ws2">
+            <h2>Student Worksheet 2: Observation vs. Assumption</h2>
+
+            <table>
+                <tr>
+                    <th>Observed / Heard</th>
+                    <th>What We Think It Means</th>
+                    <th>What We Still Need to Know</th>
+                </tr>
+                <tr>
+                    <td>Different types of waste may be found in the same bin.</td>
+                    <td>Some students may not separate their waste properly.</td>
+                    <td>Ask students if they know the correct waste segregation rules.</td>
+                </tr>
+                <tr>
+                    <td>Some recyclable materials may be thrown away.</td>
+                    <td>Students may not know which materials can be recycled.</td>
+                    <td>Check if recycling information is available around the school.</td>
+                </tr>
+                <tr>
+                    <td>Waste bins may become full during school hours.</td>
+                    <td>Collection schedules may need improvement.</td>
+                    <td>Ask school staff about the current waste collection process.</td>
+                </tr>
+            </table>
+
+        
+        </section>
+
+        <section class="card" id="ws3">
+            <h2>Student Worksheet 3: User and Stakeholder Identification</h2>
+
+            <table>
+                <tr>
+                    <th>Users / Stakeholders</th>
+                    <th>How Are They Affected?</th>
+                </tr>
+                <tr>
+                    <td>Students</td>
+                    <td>They need to know how to separate and properly dispose of their waste.</td>
+                </tr>
+                <tr>
+                    <td>Teachers</td>
+                    <td>They can guide students in following proper waste management practices.</td>
+                </tr>
+                <tr>
+                    <td>School Cleaners</td>
+                    <td>They handle collected waste and help maintain cleanliness.</td>
+                </tr>
+                <tr>
+                    <td>School Administrators</td>
+                    <td>They help manage school waste policies and collection activities.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card" id="ws4">
+            <h2>Student Worksheet 4: Ethical Issue Analysis</h2>
+
+            <table>
+                <tr>
+                    <th>Ethical Issue</th>
+                    <th>Explanation</th>
+                </tr>
+                <tr>
+                    <td>Privacy</td>
+                    <td>The system should only collect information needed for waste reports.</td>
+                </tr>
+                <tr>
+                    <td>Accuracy</td>
+                    <td>Users should provide correct information when reporting waste.</td>
+                </tr>
+                <tr>
+                    <td>Accessibility</td>
+                    <td>The website should be simple and easy for students and staff to use.</td>
+                </tr>
+                <tr>
+                    <td>Environmental Responsibility</td>
+                    <td>The system should encourage proper recycling and responsible waste disposal.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card" id="ws5">
+            <h2>Student Worksheet 5: Empathy Map</h2>
+
+            <table>
+                <tr>
+                    <th>Category</th>
+                    <th>Student's Possible Experience</th>
+                </tr>
+                <tr>
+                    <td>What They Say</td>
+                    <td>"I don't know where to put this recyclable waste."</td>
+                </tr>
+                <tr>
+                    <td>What They Think</td>
+                    <td>They may wonder if their waste is being recycled properly.</td>
+                </tr>
+                <tr>
+                    <td>What They Do</td>
+                    <td>They throw away bottles, paper, and other materials in available bins.</td>
+                </tr>
+                <tr>
+                    <td>What They Feel</td>
+                    <td>They may feel confused when there are no clear segregation labels.</td>
+                </tr>
+            </table>
+
+        </section>
+
+        <section class="card" id="ws6">
+            <h2>Student Worksheet 6: User-Centered Problem Statement</h2>
+
+            <p>
+                Students and school staff need an easier way to manage and
+                monitor recyclable waste because improper waste segregation
+                can lead to mixed waste and missed recycling opportunities.
+            </p>
+
+            <p>
+                A simple web-based system may help users report recyclable
+                materials, view collection information, and learn proper
+                waste segregation.
+            </p>
+        </section>
+
+        <section class="card" id="ws7">
+            <h2>Student Worksheet 7: IT Idea and User-Centered Evaluation</h2>
+
+            <table>
+                <tr>
+                    <th>Guide</th>
+                    <th>Group Response</th>
+                </tr>
+                <tr>
+                    <td>Proposed IT Solution</td>
+                    <td>EcoCycle - A Web-Based Waste Collection and Recycling Management System for Schools.</td>
+                </tr>
+                <tr>
+                    <td>Main Purpose</td>
+                    <td>To help students and school staff manage recyclable waste more easily.</td>
+                </tr>
+                <tr>
+                    <td>Possible Features</td>
+                    <td>Waste reporting, recycling information, collection schedules, and waste category guides.</td>
+                </tr>
+                <tr>
+                    <td>Target Users</td>
+                    <td>Students, teachers, school cleaners, and administrators.</td>
+                </tr>
+                <tr>
+                    <td>Expected Benefits</td>
+                    <td>Better waste segregation, easier reporting, and increased awareness of recycling.</td>
+                </tr>
+                <tr>
+                    <td>How to Evaluate</td>
+                    <td>Ask students and school staff to test the website and give feedback about its usefulness and ease of use.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>References and Related Research</h2>
+
+            <p>
+                These studies provide supporting information about solid
+                waste management and recycling practices in schools.
+            </p>
+
+            <ol class="references">
+                <li>
+                    Diola (2025).
+                    <i>Institutionalizing Sustainable Solid Waste Management in Philippine Secondary Schools: A Mixed-Methods Assessment of Practices, Challenges and Policy Implications.</i>
+                    <br>
+                    <a href="https://pjbs.pti.edu.ph/index.php/pjbs/article/view/7" target="_blank">
+                        Read Research Article
+                    </a>
+                </li>
+
+                <li>
+                    Gavanzo (2024).
+                    <i>Level of Implementation of Solid Waste Management (SWM) in Public Secondary Schools of Matnog, Sorsogon: Basis for Intensified SWM Action Plan.</i>
+                    <br>
+                    <a href="https://www.ejournals.ph/article.php?id=32214" target="_blank">
+                        Read Research Article
+                    </a>
+                </li>
+
+                <li>
+                    Abdon and Farin (2022).
+                    <i>Solid Waste Management Practices of High School Students in Selected Secondary Schools of Zambales, Philippines.</i>
+                    <br>
+                    <a href="https://www.innspub.net/wp-content/uploads/2022/11/JBES-V21-No1-p152-163.pdf" target="_blank">
+                        Read Research Article
+                    </a>
+                </li>
+
+                <li>
+                    Parocha, Esguerra, and Hular (2015).
+                    <i>Solid Waste Management Program: The Grade School Experience.</i>
+                    <br>
+                    <a href="https://www.ejournals.ph/article.php?id=10671" target="_blank">
+                        Read Research Article
+                    </a>
+                </li>
+
+                <li>
+                    Carale et al. (2025).
+                    <i>Common Practices of Schools in Negros Oriental in Managing Biodegradable Waste in School.</i>
+                    <br>
+                    <a href="https://rsisinternational.org/journals/ijriss/articles/common-practices-of-schools-in-negros-oriental-in-managing-biodegradable-waste-in-school/" target="_blank">
+                        Read Research Article
+                    </a>
+                </li>
+            </ol>
+
+            <h3>Other References</h3>
+
+            <ul>
+                <li>
+                    <a href="https://sdgs.un.org/goals/goal12" target="_blank">
+                        United Nations - Sustainable Development Goal 12
+                    </a>
+                </li>
+                <li>
+                    <a href="https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html" target="_blank">
+                        Republic Act No. 9003 - Ecological Solid Waste Management Act of 2000
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>EcoCycle | Promoting Responsible Waste Management in Schools</p>
+        <p>IT111 - Introduction to Computing</p>
+    </footer>
+
+</body>
+</html>
