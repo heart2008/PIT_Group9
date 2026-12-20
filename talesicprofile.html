@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My IT Profile</title>
+
+<style>
+
+/* GENERAL */
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0e6;
+    color: #4b285e;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background-color: #8a2be2;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #ffe0d2;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: palevioletred;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #4b285e;
+}
+
+/* MAIN */
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+/* SECTIONS */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(80,30,90,0.12);
+}
+
+h2 {
+    color: #8a2be2;
+    border-bottom: 3px solid peachpuff;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: palevioletred;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid palevioletred;
+    margin: 15px;
+}
+
+/* PROFILE INFORMATION */
+.profile-info {
+    background-color: #fff0e6;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    margin-top: 15px;
+}
+
+/* SITUATION PROBLEM */
+.problem {
+    background-color: #fff0e6;
+    padding: 20px;
+    border-left: 5px solid palevioletred;
+    border-radius: 8px;
+}
+
+/* SOURCE CODE */
+pre {
+    background-color: #f0e0ff;
+    color: #4b285e;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-size: 14px;
+}
+
+/* OUTPUT */
+.output img {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid peachpuff;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #8a2be2;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>My Personal Profile</h1>
+    <p>IT 112 - Computer Programming 1</p>
+    <p>Website Development and Programming</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#problem">Situation Problem</a>
+    <a href="#code">C Source Code</a>
+    <a href="#output">Program Output</a>
+</nav>
+
+<main>
+
+<!-- STUDENT PROFILE -->
+<section id="profile" class="profile">
+
+    <h2>Student Profile</h2>
+
+    <img src="https://scontent.fdvo2-2.fna.fbcdn.net/v/t1.15752-9/957887304_2297418804167928_6700439061778294490_n.jpg?stp=dst-jpg_tt6&cstp=mx1365x2048&ctp=s1365x2048&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFZCjjGHb-kvajFvlEAJqig4Or8JzHrwGjg6vwnMevAaOb_rnb5cHhdXSO8xuI0aG8n2QlUSOOyf4k5NuKydOQ0&_nc_ohc=p-h-ZQyE4OsQ7kNvwE4ilns&_nc_oc=AdqEeTGWqbK_vQkYB8wHYnuIiDvpJHDaEz_A14GqRDbjZc7--SmgrktSp4wMkWVxlrA&_nc_zt=23&_nc_ht=scontent.fdvo2-2.fna&_nc_ss=7b3a8&oh=03_Q7cD7AGuA5QF4KxDaab9ea_-bcJz0e-eyOXGMmuett2u2BLpxw&oe=6B4C3B9A" alt="My Profile Picture">
+
+    <h3> Maricel G. Talesic</h3>
+
+    <p>Bachelor of Science in Information Technology</p>
+
+    <div class="profile-info">
+
+        <p><strong>Full Name:</strong> Maricel G. Talesic</p>
+
+        <p><strong>Student ID:</strong> 2026306629</p>
+
+        <p><strong>Section:</strong> BSIT-1A</p>
+
+
+    </div>
+
+</section>
+
+<!-- ASSIGNED SITUATION PROBLEM -->
+<section id="problem">
+
+    <h2>Assigned Situation Problem</h2>
+
+    <div class="problem">
+
+        <h3>Problem: </h3>
+
+        <p>
+          A store records the available quantities of 10 products. Create a program that analyzes the quantities and counts how many products have 50 or more stocks.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- C SOURCE CODE -->
+<section id="code">
+
+    <h2>C Source Code</h2>
+
+    <p>Below is the complete source code of my C program.</p>
+
+    <br>
+
+    <pre><code>
+#include &lt;stdio.h&gt;
+
+#include <stdio.h>
+
+int main() {
+    int stocks[10];
+    int count = 0;
+
+    printf("PRODUCT STOCK ANALYZER\n\n");
+
+    // Input stock quantities
+    for (int i = 0; i < 10; i++) {
+        printf("Enter stocks for product %d: ", i + 1);
+        scanf("%d", &stocks[i]);
+
+        // Check if stocks are 50 or more
+        if (stocks[i] >= 50) {
+            count++;
+        }
+    }
+
+    // Display result
+    printf("\nRESULT\n");
+    printf("Number of products with 50 or more stocks: %d\n", count);
+
+    return 0;
+}
+    </code></pre>
+
+</section>
+
+<!-- PROGRAM OUTPUT -->
+<section id="output">
+
+    <h2>Program Output</h2>
+
+    <p>
+        This section shows the actual screenshot
+        of my C program execution.
+    </p>
+
+    <img src="https://scontent.fceb10-1.fna.fbcdn.net/v/t1.15752-9/957152727_4792296291029702_2684006847281519963_n.jpg?stp=dst-jpg_tt6&cstp=mx720x406&ctp=s720x406&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHT5F2FA1cODgDuJ-hIPvzGB8iQYWxzQwkHyJBhbHNDCXbLScrKCQBemwxP2SYh5ZHOqM5qc7VaNHEwg_ZvLJdY&_nc_ohc=c6s538U3hC4Q7kNvwF2mAjd&_nc_oc=AdoAZuVhALhyCb0guczClrT7qXhGYH_ZaPl0Uuxm4qKtbTygsDtrJVCJLcbzatDfb3M&_nc_zt=23&_nc_ht=scontent.fceb10-1.fna&_nc_ss=7b3a8&oh=03_Q7cD7AHwqrpVyUO0jGtY0dPNcOebEDfIwEIfpJg17CPZwiPTHA&oe=6B4C3E6E" alt="Program Output Screenshot">
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>IT 112 - Computer Programming 1</h3>
+
+</footer>
+
+</body>
+</html>
