@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My IT Profile</title>
+
+<style>
+
+/* GENERAL */
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0e6;
+    color: #4b285e;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background-color: #8a2be2;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #ffe0d2;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: palevioletred;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #4b285e;
+}
+
+/* MAIN */
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+/* SECTIONS */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(80,30,90,0.12);
+}
+
+h2 {
+    color: #8a2be2;
+    border-bottom: 3px solid peachpuff;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: palevioletred;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid palevioletred;
+    margin: 15px;
+}
+
+/* PROFILE INFORMATION */
+.profile-info {
+    background-color: #fff0e6;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    margin-top: 15px;
+}
+
+/* SITUATION PROBLEM */
+.problem {
+    background-color: #fff0e6;
+    padding: 20px;
+    border-left: 5px solid palevioletred;
+    border-radius: 8px;
+}
+
+/* SOURCE CODE */
+pre {
+    background-color: #f0e0ff;
+    color: #4b285e;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-size: 14px;
+}
+
+/* OUTPUT */
+.output img {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid peachpuff;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #8a2be2;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>My Personal Profile</h1>
+    <p>IT 112 - Computer Programming 1</p>
+    <p>Website Development and Programming</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#problem">Situation Problem</a>
+    <a href="#code">C Source Code</a>
+    <a href="#output">Program Output</a>
+</nav>
+
+<main>
+
+<!-- STUDENT PROFILE -->
+<section id="profile" class="profile">
+
+    <h2>Student Profile</h2>
+
+    <img src="https://scontent.fcgy1-2.fna.fbcdn.net/v/t39.30808-6/938364698_122130387213416993_1657366046006226712_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NahsdNS-Z9AQ7kNvwEV92w8&_nc_oc=AdrnpOUH86oee31pizZu5zX3_kE14ql2-nTWV8ks_KmdOQTfxro0u7VlMVGMBZrUP-0&_nc_zt=23&_nc_ht=scontent.fcgy1-2.fna&_nc_gid=styDRWsR95bNbffnOwjXNQ&_nc_ss=7b3a8&oh=00_AQUX0Dgz31XAdEQV8FDTva7fXeru2rWPpjBVHd5uRtPufw&oe=6B2D44F7" alt="My Profile Picture">
+
+    <h3>Fatima Villegas</h3>
+
+    <p>Bachelor of Science in Information Technology</p>
+
+    <div class="profile-info">
+
+        <p><strong>Full Name:</strong> Fatima Villegas</p>
+
+        <p><strong>Student ID:</strong> 2026306687</p>
+
+        <p><strong>Section:</strong> BSIT-1A</p>
+
+
+    </div>
+
+</section>
+
+<!-- ASSIGNED SITUATION PROBLEM -->
+<section id="problem">
+
+    <h2>Assigned Situation Problem</h2>
+
+    <div class="problem">
+
+        <h3>Problem: </h3>
+
+        <p>
+            An instructor records the quiz scores of 10 students. Create a program that analyzes the scores and counts how many students obtained 75 or above.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- C SOURCE CODE -->
+<section id="code">
+
+    <h2>C Source Code</h2>
+
+    <p>Below is the complete source code of my C program.</p>
+
+    <br>
+
+    <pre><code>
+#include &lt;stdio.h&gt;
+
+#include <stdio.h>
+
+#include <stdio.h>
+
+int main() {
+
+    int score;
+    int count = 0;
+
+    printf("QUIZ SCORE ANALYZER\n");
+    printf("-------------------\n");
+
+    for (int i = 1; i <= 10; i++) {
+        printf("Enter score of student %d: ", i);
+        scanf("%d", &score);
+
+        if (score >= 75) {
+            count++;
+        }
+    }
+
+    printf("\nRESULT\n");
+    printf("-------------------\n");
+    printf("Number of students who got 75 or above: %d\n", count);
+
+    return 0;
+}
+
+
+    </code></pre>
+
+</section>
+
+<!-- PROGRAM OUTPUT -->
+<section id="output">
+
+    <h2>Program Output</h2>
+
+    <p>
+        This section shows the actual screenshot
+        of my C program execution.
+    </p>
+
+    <img src="https://scontent.fcgy1-3.fna.fbcdn.net/v/t1.15752-9/952283515_2088686281846300_3944098474492730039_n.jpg?stp=dst-jpg_tt6&cstp=mx706x644&ctp=s706x644&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_ohc=8_mMo3bFRV8Q7kNvwGQOqMZ&_nc_oc=AdqHA92exhGPcbdVonkqecTPB56-QCevkkUoK0qvXRe9sBfE-E5LnWdEbxq3x60IqpQ&_nc_zt=23&_nc_ht=scontent.fcgy1-3.fna&_nc_ss=7b3a8&oh=03_Q7cD7AGOkgX3_Ba6uiMIIdTHe9pRv_wCOUK9CwMWbDjpiYEU3g&oe=6B4EE1D6" alt="Program Output Screenshot">
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>IT 112 - Computer Programming 1</h3>
+
+</footer>
+
+</body>
+</html>
